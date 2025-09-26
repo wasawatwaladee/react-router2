@@ -19,6 +19,9 @@ import ProductsPage from "../pages/ProductsPage";
     },
     {path:'*',element:<ErrorPage />}
    
-])
+],{
+    basename:'/react-router2'
+}
+)
 
 export default router
